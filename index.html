@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuit de la Traversée 2026 - Impact Centre Chrétien</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Alex+Brush&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated gradient background -->
+    <div class="gradient-bg"></div>
+    <div class="diagonal-sweep"></div>
+
+    <!-- Decorative circles -->
+    <div class="circle-decoration circle-1"></div>
+    <div class="circle-decoration circle-2"></div>
+    <div class="circle-decoration circle-3"></div>
+
+    <div class="container">
+        <!-- Header with logo -->
+        <header class="header">
+            <div class="logo">
+                <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M30 5 L35 15 L30 25 L25 15 Z M20 20 L30 25 L40 20 M15 30 Q30 35 45 30" stroke="white" stroke-width="2" fill="none"/>
+                    <path d="M25 35 Q30 40 35 35" stroke="#C5B358" stroke-width="2" fill="none"/>
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-main">Impact</span>
+                    <span class="logo-sub">Centre Chrétien</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <!-- Russian Flag -->
+            <div class="flag-container">
+                <div class="flag">
+                    <div class="flag-stripe white"></div>
+                    <div class="flag-stripe blue"></div>
+                    <div class="flag-stripe red"></div>
+                </div>
+                <div class="flag-pole"></div>
+            </div>
+
+            <!-- Main Title with decorative elements -->
+            <div class="title-container">
+                <div class="decorative-line top-line"></div>
+
+                <h1 class="main-title">
+                    <span class="nuit-script">Nuit</span>
+                    <span class="de-la">de la</span>
+                    <span class="traversee-bold">TRAVERSÉE</span>
+                </h1>
+
+                <div class="year-badge">
+                    <span class="year-dot"></span>
+                    <span class="year-text">2026</span>
+                </div>
+
+                <div class="decorative-line bottom-line"></div>
+            </div>
+
+            <!-- Date and Time -->
+            <div class="date-time-section">
+                <div class="date-display">
+                    <span class="mer">MER.</span>
+                    <span class="day-number">31</span>
+                    <span class="dec">DEC.</span>
+                </div>
+
+                <div class="time-display">
+                    <div class="time-block">
+                        <span class="time-label">DE</span>
+                        <span class="time-value">20H</span>
+                    </div>
+                    <span class="time-separator">|</span>
+                    <div class="time-block">
+                        <span class="time-label">À</span>
+                        <span class="time-value">02H</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dress Code -->
+            <div class="dress-code-section">
+                <div class="dress-icon">
+                    <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                        <path d="M25 25 L30 45 L25 65 L35 65 L35 45 L30 25 Z" stroke="#C5B358" stroke-width="1.5" fill="rgba(197, 179, 88, 0.1)"/>
+                        <path d="M50 25 L55 45 L50 65 L60 65 L60 45 L55 25 Z" stroke="#C5B358" stroke-width="1.5" fill="rgba(197, 179, 88, 0.1)"/>
+                    </svg>
+                </div>
+                <div class="dress-code-content">
+                    <div class="dress-code-title">DRESS CODE</div>
+                    <div class="dress-code-colors">
+                        <div class="color-item">
+                            <span class="color-dot gold"></span>
+                            <span class="color-name">OR</span>
+                        </div>
+                        <div class="color-item">
+                            <span class="color-dot white"></span>
+                            <span class="color-name">BLANC</span>
+                        </div>
+                        <div class="color-item">
+                            <span class="color-dot blue"></span>
+                            <span class="color-name">BLEU MARINE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Save the Date -->
+            <div class="save-date">
+                <span class="save-date-text">SAVE THE DATE</span>
+            </div>
+
+            <!-- Location -->
+            <div class="location">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="#C5B358">
+                    <circle cx="12" cy="12" r="10" fill="#C5B358"/>
+                    <circle cx="12" cy="10" r="3" fill="white"/>
+                    <path d="M12 13 L12 18" stroke="white" stroke-width="2"/>
+                </svg>
+                <span class="location-text">лихов перелок ⅔ ст 1</span>
+            </div>
+        </section>
+
+        <!-- Registration Form Section -->
+        <section class="registration-section">
+            <div class="form-wrapper">
+                <div class="form-header">
+                    <h2 class="form-title">Réservez Votre Place</h2>
+                    <p class="form-subtitle">pour la Traversée</p>
+                    <div class="form-divider"></div>
+                </div>
+
+                <form id="registrationForm" class="registration-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Nom & Prénom</label>
+                            <input type="text" id="fullName" name="fullName" required placeholder="Votre nom complet">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Adresse Email</label>
+                            <input type="email" id="email" name="email" required placeholder="votre.email@exemple.com">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Numéro de Téléphone (WhatsApp)</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+7 XXX XXX XX XX">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guests">Nombre d'Invités</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Sélectionnez...</option>
+                                <option value="1">1 personne</option>
+                                <option value="2">2 personnes</option>
+                                <option value="3">3 personnes</option>
+                                <option value="4">4 personnes</option>
+                                <option value="5">5 personnes</option>
+                                <option value="6">6 personnes</option>
+                                <option value="7">7 personnes</option>
+                                <option value="8">8 personnes</option>
+                                <option value="9">9 personnes</option>
+                                <option value="10">10 personnes</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="checkbox-wrapper">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="dressCode" name="dressCode" required>
+                                <span class="checkmark"></span>
+                                <span class="checkbox-label">J'ai lu et m'engage à respecter le code vestimentaire (Or, Blanc, Bleu Marine)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        <span class="button-text">Réserver Ma Place</span>
+                        <span class="button-icon">✨</span>
+                    </button>
+                </form>
+
+                <div id="successMessage" class="success-message hidden">
+                    <div class="success-icon">🎉</div>
+                    <h3 class="success-title">Votre place est réservée!</h3>
+                    <p class="success-text">Un email de confirmation vous sera envoyé sous peu.</p>
+                    <p class="success-blessing">Que Dieu vous bénisse!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-divider"></div>
+            <p class="footer-text">&copy; 2026 Impact Centre Chrétien. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
